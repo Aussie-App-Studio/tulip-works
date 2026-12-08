@@ -755,7 +755,7 @@ export const TULIP_APPS: TulipApp[] = [
       '100% offline — works anywhere with zero internet required',
       'Zero ads, zero accounts, zero tracking',
     ],
-    icon: './app-icons/scripture-primer.webp',
+    icon: './app-icons/bible-cards.svg',
     banner: './app-banners/bible-flashcards.jpg',
     accentGradient: 'from-rose-600 to-amber-600',
     fallbackEmoji: '🃏',

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="108" height="108" role="img" aria-label="Bible Cards app icon">
+  <defs>
+    <linearGradient id="bc-bg" x1="0" y1="0" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#991B1B" />
+      <stop offset="55%" stop-color="#B91C1C" />
+      <stop offset="100%" stop-color="#D97706" />
+    </linearGradient>
+    <linearGradient id="bc-card" x1="28" y1="22" x2="78" y2="86" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFBEB" />
+      <stop offset="100%" stop-color="#FDE68A" />
+    </linearGradient>
+    <linearGradient id="bc-ribbon" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FBBF24" />
+      <stop offset="100%" stop-color="#D97706" />
+    </linearGradient>
+    <clipPath id="bc-squircle">
+      <rect x="0" y="0" width="108" height="108" rx="24" ry="24" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#bc-squircle)">
+    <rect x="0" y="0" width="108" height="108" fill="url(#bc-bg)" />
+    <!-- Back card -->
+    <rect x="24" y="25" width="48" height="62" rx="9" fill="#FEF3C7" opacity="0.45" transform="rotate(-8 48 56)" />
+    <!-- Front card -->
+    <rect x="31" y="21" width="49" height="65" rx="9" fill="url(#bc-card)" />
+    <!-- Golden bookmark ribbon -->
+    <path d="M64,21 H73 V42 L68.5,38 L64,42 Z" fill="url(#bc-ribbon)" />
+    <!-- Subtle card lines -->
+    <rect x="40" y="45" width="28" height="4.5" rx="2.25" fill="#B45309" opacity="0.55" />
+    <rect x="40" y="55" width="31" height="4.5" rx="2.25" fill="#B45309" opacity="0.4" />
+    <rect x="40" y="65" width="22" height="4.5" rx="2.25" fill="#B45309" opacity="0.3" />
+    <!-- Small cross accent -->
+    <path d="M46,31 V40 M42.5,34.5 H49.5" stroke="#B91C1C" stroke-width="2.6" stroke-linecap="round" />
+  </g>
+</svg>
