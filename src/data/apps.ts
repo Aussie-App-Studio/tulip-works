@@ -744,8 +744,8 @@ export const TULIP_APPS: TulipApp[] = [
     },
   },
   {
-    id: 'bible-flashcards',
-    name: 'Bible Flashcards & Memory',
+    id: 'bible-cards',
+    name: 'Bible Cards',
     tagline: 'Bite-sized Scripture & theology flash cards for pastors and believers.',
     description:
       'Quick, memorable flash cards to help hide Scripture in your heart and review key Christian doctrines and quick-reference verses in a couple of minutes while waiting for coffee. Built with Kotlin & Jetpack Compose — 100% offline with zero ads or tracking.',
@@ -761,13 +761,13 @@ export const TULIP_APPS: TulipApp[] = [
     fallbackEmoji: '🃏',
     platforms: ['android'],
     categories: ['android', 'bible-church'],
-    githubRepo: 'Christian-Flash-Cards',
-    githubUrl: 'https://github.com/Aussie-App-Studio/Christian-Flash-Cards',
+    githubRepo: 'Bible-Cards',
+    githubUrl: 'https://github.com/Aussie-App-Studio/Bible-Cards',
     storeLinks: [
       {
         label: 'GitHub',
         store: 'github',
-        url: 'https://github.com/Aussie-App-Studio/Christian-Flash-Cards',
+        url: 'https://github.com/Aussie-App-Studio/Bible-Cards',
       },
     ],
     downloads: [
@@ -775,9 +775,9 @@ export const TULIP_APPS: TulipApp[] = [
         platform: 'android',
         label: 'Android App (.apk)',
         subtitle: 'Android 7.0+ · 100% offline',
-        githubRepo: 'Christian-Flash-Cards',
+        githubRepo: 'Bible-Cards',
         assetMatch: '\\.apk$',
-        url: 'https://github.com/Aussie-App-Studio/Christian-Flash-Cards/releases/latest',
+        url: 'https://github.com/Aussie-App-Studio/Bible-Cards/releases/latest',
         version: 'v1.0',
         installHint:
           'Tap the downloaded .apk on your Android phone and allow install from browser.',
