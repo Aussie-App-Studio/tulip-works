@@ -82,6 +82,66 @@ export const TULIP_APPS: TulipApp[] = [
     },
   },
   {
+    id: 'snappaste',
+    name: 'SnapPaste',
+    tagline: 'Automatically puts new phone photos & screenshots straight onto your Windows clipboard.',
+    description:
+      'A tiny (~4 MB) native Windows 11 Rust utility that watches your Windows Phone Link / Cross Device folder in the background. Take a photo or screenshot on your phone, and SnapPaste auto-rotates, resizes, and copies it straight to your PC clipboard — ready to Ctrl+V in seconds.',
+    highlights: [
+      'Tiny ~4 MB native Windows 11 Rust utility — zero bloat',
+      'Uses Windows 11 Phone Link / Cross Device — no extra phone app needed',
+      'Auto-rotates EXIF portrait photos & clears clipboard after paste',
+      '100% offline, open source (GPLv3), no ads, no tracking',
+    ],
+    icon: './app-icons/snappaste.png',
+    banner: './app-banners/snappaste.jpg',
+    accentGradient: 'from-sky-600 to-indigo-600',
+    fallbackEmoji: '📋',
+    platforms: ['windows'],
+    categories: ['desktop', 'everyday'],
+    badge: 'Windows 11 Utility',
+    githubRepo: 'SnapPaste',
+    githubUrl: 'https://github.com/Aussie-App-Studio/SnapPaste',
+    storeLinks: [
+      {
+        label: 'GitHub',
+        store: 'github',
+        url: 'https://github.com/Aussie-App-Studio/SnapPaste',
+      },
+      {
+        label: 'Privacy Policy',
+        store: 'web',
+        url: 'https://aussie-app-studio.github.io/SnapPaste/privacy-policy.html',
+      },
+    ],
+    downloads: [
+      {
+        platform: 'windows',
+        label: 'Windows Portable (.exe)',
+        subtitle: 'Windows 11 (64-bit) · Single file, no installer needed',
+        githubRepo: 'SnapPaste',
+        assetMatch: '\\.exe$',
+        url: 'https://github.com/Aussie-App-Studio/SnapPaste/releases/latest/download/snappaste.exe',
+        version: 'v0.1.0',
+        fileSize: '4.1 MB',
+        installHint:
+          'Double-click snappaste.exe (if SmartScreen appears, click More info → Run anyway).',
+      },
+    ],
+    pricing: {
+      type: 'free',
+      note: 'Free & open source (GPLv3) · Zero internet access',
+    },
+    installSteps: {
+      title: 'Quick Setup',
+      steps: [
+        'Make sure Phone Link / Cross Device photo sync is enabled on Windows 11.',
+        'Download and run snappaste.exe (no installer required).',
+        'Snap a photo or screenshot on your phone — hit Ctrl+V on your PC as soon as the toast pops up!',
+      ],
+    },
+  },
+  {
     id: 'bible-hover',
     name: 'Bible Hover',
     tagline: 'Hover over any Bible reference on the web to read it instantly in 0ms.',
@@ -521,8 +581,24 @@ export const TULIP_APPS: TulipApp[] = [
         store: 'github',
         url: 'https://github.com/Aussie-App-Studio/Pix-Relay',
       },
+      {
+        label: 'Windows PC GitHub',
+        store: 'github',
+        url: 'https://github.com/Aussie-App-Studio/Pix-Relay-Auto-PC-Sync',
+      },
     ],
     downloads: [
+      {
+        platform: 'windows',
+        label: 'Windows PC Sync (.exe / .msix)',
+        subtitle: 'Windows 10 & 11 (64-bit)',
+        githubRepo: 'Pix-Relay-Auto-PC-Sync',
+        assetMatch: '\\.(exe|msi|msix|zip)$',
+        url: 'https://github.com/Aussie-App-Studio/Pix-Relay-Auto-PC-Sync/releases/latest',
+        version: 'v1.0.0',
+        installHint:
+          'Download the latest Windows release, install or run it, and pair with your Pixel over home Wi-Fi.',
+      },
       {
         platform: 'macos',
         label: 'macOS Universal (.dmg)',
@@ -667,6 +743,51 @@ export const TULIP_APPS: TulipApp[] = [
       note: 'Free local utility',
     },
   },
+  {
+    id: 'bible-flashcards',
+    name: 'Bible Flashcards & Memory',
+    tagline: 'Bite-sized Scripture & theology flash cards for pastors and believers.',
+    description:
+      'Quick, memorable flash cards to help hide Scripture in your heart and review key Christian doctrines and quick-reference verses in a couple of minutes while waiting for coffee. Built with Kotlin & Jetpack Compose — 100% offline with zero ads or tracking.',
+    highlights: [
+      'Bite-sized Scripture memory & theology quick-reference cards',
+      'Clean, distraction-free Jetpack Compose interface',
+      '100% offline — works anywhere with zero internet required',
+      'Zero ads, zero accounts, zero tracking',
+    ],
+    icon: './app-icons/scripture-primer.webp',
+    banner: './app-banners/bible-flashcards.jpg',
+    accentGradient: 'from-rose-600 to-amber-600',
+    fallbackEmoji: '🃏',
+    platforms: ['android'],
+    categories: ['android', 'bible-church'],
+    githubRepo: 'Christian-Flash-Cards',
+    githubUrl: 'https://github.com/Aussie-App-Studio/Christian-Flash-Cards',
+    storeLinks: [
+      {
+        label: 'GitHub',
+        store: 'github',
+        url: 'https://github.com/Aussie-App-Studio/Christian-Flash-Cards',
+      },
+    ],
+    downloads: [
+      {
+        platform: 'android',
+        label: 'Android App (.apk)',
+        subtitle: 'Android 7.0+ · 100% offline',
+        githubRepo: 'Christian-Flash-Cards',
+        assetMatch: '\\.apk$',
+        url: 'https://github.com/Aussie-App-Studio/Christian-Flash-Cards/releases/latest',
+        version: 'v1.0',
+        installHint:
+          'Tap the downloaded .apk on your Android phone and allow install from browser.',
+      },
+    ],
+    pricing: {
+      type: 'free',
+      note: '100% Free & Offline',
+    },
+  },
 ];
 
 /**
@@ -745,19 +866,5 @@ export const IN_PRODUCTION_APPS: InProductionApp[] = [
     icon: './app-icons/goal-charts.svg',
     emoji: '⭐',
     eta: 'In the workshop',
-  },
-  {
-    id: 'pastors-scripture-primer',
-    name: 'Pastors Scripture Primer',
-    tagline: 'Bite-sized Bible & theology flash cards.',
-    description:
-      'Quick, memorable flash cards to help hide Scripture in your heart and review key doctrines in a couple of minutes while waiting for coffee.',
-    stage: 'Early Build',
-    progress: 35,
-    platforms: ['android'],
-    accentColor: '#DC2626',
-    icon: './app-icons/scripture-primer.webp',
-    emoji: '🃏',
-    eta: 'Sprouting',
   },
 ];
